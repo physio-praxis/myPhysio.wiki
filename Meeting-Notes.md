@@ -1,4 +1,3 @@
-# Meetings
 All meeting notes, the newest are on the top! 
 
 ## 28.03.2024 Mahmoud & Marco & Steffi
