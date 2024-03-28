@@ -12,6 +12,8 @@ All meeting notes, the newest are on the top!
 * in customer/pet detail view add a button to customer and pet to edit information in a modal
 * dsgvo sheet attribute on customer to identify if signed or not (first manually, later automatically)
 * invoice check attribute should be checked if there are products/treatments which don't have a invoice number, that means it's not paid yet
+* Medical History attribute should be empty when creating the animal (red empty field) and then turn to green when the Medical history is filled (green date field).
+* Attention Note should be distinct (red background) with a fix word (cave: ), if no Attention notes are included the note should not be visible.
 
 
 
