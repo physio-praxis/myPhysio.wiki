@@ -18,7 +18,7 @@ All meeting notes, the newest are on the top!
 * Attention Note should be distinct (red background) with a fix word (cave: ), if no Attention notes are included the note should not be visible.
 * the detail view shouldn't contain appointments, it should containt treatments, which were done to the related pet (brief information about the treatment with a link to detail view treatments)
 
-### Tasks:
+### Tasks
 * [ ] Add missing informations to the database (Steffi & Marco)
 * [ ] Start with the layout of the customer view (Mahmoud, Simon, Felix, Marco)
 
